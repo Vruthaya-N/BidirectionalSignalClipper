@@ -1,0 +1,5 @@
+"Reference","Qty","Value","Footprint","Datasheet"
+"D1,D2","2","3.3V","Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal",""
+"J1","1","INPUT","Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",""
+"J2","1","OUTPUT","Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",""
+"R1","1","2.2k","Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",""
