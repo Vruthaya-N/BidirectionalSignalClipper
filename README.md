@@ -6,7 +6,7 @@ signal using back-to-back Zener diodes.
 
 ## PCB Preview
 
-![3D View](Images/Angled_View.png)
+![3D View](Angled_View.png)
 
 ## Design Specifications
 
@@ -27,11 +27,11 @@ resistor limits the current through the diodes.
 
 ## PCB Layout
 
-![PCB Layout](Images/Final_PCB.png)
+![PCB Layout](Final_PCB.png)
 
 ## Circuit Schematic
 
-![Schematic](Images/Final_schematic.png)
+![Schematic](Final_schematic.png)
 
 ## Project Files
 
