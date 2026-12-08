@@ -44,4 +44,4 @@ resistor limits the current through the diodes.
 ## Project Status
 
 PCB design and manufacturing file generation completed.
-Physical fabrication and hardware testing are pending.
+
